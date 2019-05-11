@@ -1,7 +1,7 @@
 {{親近關係}}
 {{Love sidebar}}
 
-'''人际吸引'''（{{lang-en|interpersonal attraction}}）是指[[個人|人与人]]之间的吸引，它会导致[[柏拉图式恋爱|柏拉图式的]]或[[浪漫關係]]的发展。它不同于诸如{{le|外表吸引力|physical attractiveness}}之类的感知，涉及到什么是美丽或有吸引力的，什么不是之类观点。
+'''人际吸引'''（{{lang-en|interpersonal attraction}}）是指[[個人|人与人]]之间的吸引，它会导致[[柏拉图式恋爱|柏拉图式的]]或[[浪漫關係]]的发展。它不同于诸如{{le|外貌吸引力|physical attractiveness}}之类的感知，涉及到什么是美丽或有吸引力的，什么不是之类观点。
 
 人际吸引的研究是[[社会心理学]]的一个重要研究领域。人际吸引力与一个人喜欢、不喜欢或讨厌某人的程度有关。它可以被看作是一种作用于两个人之间的力量，这种力量倾向于把他们拉到一起，阻止他们分离。在衡量人际吸引力时，必须参考被吸引者和吸引者的素质，以达到预测的准确性。有人建议在确定吸引力时，既要考虑个性因素，也要考虑情境因素。
 
@@ -10,14 +10,14 @@
 
 Kiesler和Goldberg分析了各种通常用作吸引力度量的反应度量，并提取了两个因素：第一种是以社会情感为主要特征，包括喜欢、愿意参加社交俱乐部和聚会、选择座位和一起吃午饭等变量。第二种包括投票、钦佩和尊重，以及寻求对方的意见等变量。<ref name=byrne1973 /> 另一种广泛使用的衡量方式是，以感兴趣的人的主观评价或判断来衡量口头反应。<ref name=byrne1973 />
 
-==Causes==
-There are many factors that lead to interpersonal attraction. Studies suggest that all factors involve social reinforcement.<ref>{{cite book | last=Carlson | first=N. R. | date=1999–2000 | title=Psychology: The Science of Behaviour | edition=Canadian | pages=506–507 | location=Scarborough, Ontario | publisher=Allyn and Bacon Canada}}</ref> The most frequently studied include [[physical attractiveness]], [[propinquity]] (frequency of interaction), [[亲密关系|familiarity]], [[similarity (psychology)|similarity]], [[配合度 (人際關係)|complementarity]], [[reciprocal liking]], and [[增强|reinforcement]]. The impact of familiarity, for example, is shown in the way physical proximity and interaction enhances cohesiveness, a social concept that facilitates communication and positive attitude towards a particular individual on account of similarities or the ability to satisfy important goals.<ref>{{Cite book|title=Encyclopedia of Human Relationships|last=Reis|first=Harry|last2=Sprecher|first2=Susan|publisher=SAGE Publications, Inc.|year=2009|isbn=978-1-4129-5846-2|location=London|pages=}}</ref> Similarity is believed to more likely lead to liking and attraction than differences.<ref>{{Cite book|title=Social Psychology Alive|last=Breckler|first=Steven|last2=Olson|first2=James|last3=Wiggins|first3=Elizabeth|publisher=Thomas Wadsworth|year=2005|isbn=978-0-534-57834-3|location=Belmont, CA|pages=525}}</ref> Numerous studies have focused on the role of physical attractiveness to personal attraction. One finding was that people tend to attribute positive qualities such as intelligence, competence, and warmth to individuals who have a pleasing physical appearance.<ref>{{Cite book|title=Psychology: Themes and Variations, Briefer Version|last=Weiten|first=Wayne|publisher=Cengage Learning|year=2014|isbn=978-1-133-95783-6|location=|pages=432}}</ref>
+==成因==
+人际吸引的成因很多。研究表明，所有因素都与社会强化有关。<ref>{{cite book | last=Carlson | first=N. R. | date=1999–2000 | title=Psychology: The Science of Behaviour | edition=Canadian | pages=506–507 | location=Scarborough, Ontario | publisher=Allyn and Bacon Canada}}</ref> 最常被研究的包括{{le|外貌吸引力|physical attractiveness}}、{{le|接近性|propinquity}}（相互交流的频率）、[[亲密关系|熟悉度]]、{{le|相似性|similarity (psychology)}}、[[配合度 (人際關係)|互补性]]、{{le|相互喜欢|reciprocal liking}}和[[增強]]。例如，熟悉度的影响表现为物理上的接近和互动增强了凝聚力，这是一个促进交流的社会概念，由于相似性或满足重要目标的能力，而对特定个体的积极态度。<ref>{{Cite book|title=Encyclopedia of Human Relationships|last=Reis|first=Harry|last2=Sprecher|first2=Susan|publisher=SAGE Publications, Inc.|year=2009|isbn=978-1-4129-5846-2|location=London|pages=}}</ref> 相似性被认为比差异更容易引起喜爱和吸引力。<ref>{{Cite book|title=Social Psychology Alive|last=Breckler|first=Steven|last2=Olson|first2=James|last3=Wiggins|first3=Elizabeth|publisher=Thomas Wadsworth|year=2005|isbn=978-0-534-57834-3|location=Belmont, CA|pages=525}}</ref> 许多研究都集中在外貌吸引力对个人吸引力的作用上。其中一项发现是，人们倾向于将诸如智力、能力和热情等积极的品质归功于外表美丽的人。<ref>{{Cite book|title=Psychology: Themes and Variations, Briefer Version|last=Weiten|first=Wayne|publisher=Cengage Learning|year=2014|isbn=978-1-133-95783-6|location=|pages=432}}</ref>
 
-==Propinquity effect==
-The propinquity effect relies on the observation that: "The more we see and interact with a person, the more likely he or she is to become our friend or sexual partner." This effect is very similar to the mere [[多看效應|exposure effect]] in that the more a person is exposed to a stimulus, the more the person likes it; however, there are exceptions.<ref name=miller2006>{{cite book | last=Miller | first=R. | last2=Perlman | first2=D. | last3=Brehm | first3=S. | year=2006 | title=Intimate Relationships | location=New York | publisher=McGraw-Hill}}</ref>{{page number needed|date=January 2018}} Familiarity can also occur without physical exposure. Recent studies show that relationships formed over the Internet resemble those developed face-to-face, in terms of perceived quality and depth.<ref>{{cite journal | last1 = Bargh | first1 = J. A. | last2 = McKenna | first2 = K. Y. A. | year = 2004 | title = The internet and social life | journal = Annual Review of Psychology | volume = 55 | pages = 573–590 | doi=10.1146/annurev.psych.55.090902.141922| pmid = 14744227 | citeseerx = 10.1.1.586.3942 }}</ref>
+==接近效应==
+接近效应依赖于这样一种观察：“我们与一个人见面和互动越多，他或她就越有可能成为我们的朋友或性伙伴。”这种效应与单纯的[[多看效應]]非常相似，一个人受到的刺激越多，他就越喜欢这种刺激，不过也有例外。<ref name=miller2006>{{cite book | last=Miller | first=R. | last2=Perlman | first2=D. | last3=Brehm | first3=S. | year=2006 | title=Intimate Relationships | location=New York | publisher=McGraw-Hill}}</ref> 在没有真正的接触下也可以产生熟悉感。<ref>{{cite journal | last1 = Bargh | first1 = J. A. | last2 = McKenna | first2 = K. Y. A. | year = 2004 | title = The internet and social life | journal = Annual Review of Psychology | volume = 55 | pages = 573–590 | doi=10.1146/annurev.psych.55.090902.141922| pmid = 14744227 | citeseerx = 10.1.1.586.3942 }}</ref>
 
-==Exposure effect==
-The [[多看效應|exposure effect]], also known as the familiarity principle, states that the more a person is exposed to something, the more they come to like it. This applies equally to both objects and people.<ref name=miller2006 /> A clear illustration is in a 1992 study: the researchers had four women of similar appearance attend a large college course over a semester such that each woman attended a different number of sessions (0, 5, 10, or 15). Students then rated the women for perceived familiarity, attractiveness and similarity at the end of the term. Results indicated a strong effect of exposure on attraction that was mediated by the effect of exposure on familiarity.<ref>{{cite journal | last=Moreland | first=Richard L. | last2=Beach | first2=Scott R. | title=Exposure effects in the classroom: The development of affinity among students | journal=Journal of Experimental Social Psychology | date=May 1992 | volume=28 | issue=3 | pages=255–276 | url=http://www.sciencedirect.com/science/article/pii/002210319290055O | doi=10.1016/0022-1031(92)90055-O}}</ref> However, exposure does not always increase attraction. For example, the social allergy effect can occur when a person grows increasingly annoyed by and hypersensitive to another's repeated behaviors instead of growing more fond of his or her idiosyncrasies over time.<ref>{{cite journal | last=Cunningham | first=Michael R. | last2=Shamblen | first2=Stephen R. | last3=Barbee | first3=Anita P. | last4=Ault | first4=Lara K. | title=Social allergies in romantic relationships: Behavioral repetition, emotional sensitization, and dissatisfaction in dating couples | journal=Personal Relationships | date= April 2005 | volume=12 | issue=2 | pages=273–295 | doi=10.1111/j.1350-4126.2005.00115.x}}</ref>
+==多看效应==
+[[多看效應]]，也被称为熟悉定律，说明一个人接触到某个事物越多，就越喜欢它。这对物体和人都适用。<ref name=miller2006 /> 1992年的一项研究清楚地说明了这一点: 研究人员让四名相貌相似的女性在一个学期内参加一个大型的大学课程，每个女性参加的课程数量不同（0、5、10或15）。然后，学生们在学期结束时对这些女生的熟悉度、吸引力和相似性进行打分。<ref>{{cite journal | last=Moreland | first=Richard L. | last2=Beach | first2=Scott R. | title=Exposure effects in the classroom: The development of affinity among students | journal=Journal of Experimental Social Psychology | date=May 1992 | volume=28 | issue=3 | pages=255–276 | url=http://www.sciencedirect.com/science/article/pii/002210319290055O | doi=10.1016/0022-1031(92)90055-O}}</ref> 然而，多看并不总是增加吸引力。例如，当一个人对另一个人的重复行为变得越来越烦恼和过敏，而不是越来越喜欢他或她的特质时，就会发生社会过敏效应。<ref>{{cite journal | last=Cunningham | first=Michael R. | last2=Shamblen | first2=Stephen R. | last3=Barbee | first3=Anita P. | last4=Ault | first4=Lara K. | title=Social allergies in romantic relationships: Behavioral repetition, emotional sensitization, and dissatisfaction in dating couples | journal=Personal Relationships | date= April 2005 | volume=12 | issue=2 | pages=273–295 | doi=10.1111/j.1350-4126.2005.00115.x}}</ref>
 
 ==Similarity attraction effect==
 
@@ -89,28 +89,28 @@ A 2009 study by Melissa Burkley and Jessica Parker found that 59% of women teste
 {{main|Relationship breakup}}
 There are several reasons that a relationship, whether friendly or romantic, may come to an end ([[分手|break up]]). One reason derives from the [[公平理论|equity theory]]: if a person in the relationship feels that the personal [[Cost-benefit analysis|costs]] of being in the relationship outweigh the rewards there is a strong chance that this person will end the relationship. For instance, the costs may outweigh the rewards due to guilt and shame.{{Citation needed|date=July 2011}}
 
-==See also==
+==参见==
 {{Div col|colwidth=25em}}
 *[[Bad boy (archetype)]]
 *[[Beer goggles]]
-*[[約會|Dating]]
-*[[感情纽带|Human bonding]]
-*[[配合度 (人際關係)|Interpersonal compatibility]]
+*[[約會]]
+*[[感情纽带]]
+*[[配合度 (人際關係)|配合度]]
 *[[Love (scientific views)]]
 *[[Platonic love]]
 *[[Pratfall effect]]
-*[[青春期恋爱|Puppy love]]
-*[[勾引|Seduction]]
-*[[性感|Sexual attraction]]
-*[[社会人格学|Socionics]]
+*[[青春期恋爱]]
+*[[勾引]]
+*[[性感]]
+*[[社会人格学]]
 *[[Social connection]]
 *[[Vulnerability and care theory of love]]
 {{div col end}}
 
-==Notes==
+==注释==
 {{Reflist}}
 
-==References==
+==参考文献==
 *{{cite book|author=Aronson, Elliot | authorlink2=Timothy D. Wilson | last2=Wilson | first2=Timothy D. | last3=Akert | first3=Robin M. | title=Social Psychology | edition=6th | location=New Jersey | publisher=Upper Saddle River | year=2007}}
 *{{cite journal | last1 = Drayer | first1 = D. C. | last2 = Horowitz | year = 1997 | first2 = Leonard M. | title = When do opposites attract? Interpersonal complementarity versus similarity | journal = Journal of Personality and Social Psychology | volume = 72 | issue = 3| pages = 592–603 | url=https://pdfs.semanticscholar.org/73dd/b3511e7b27fc746409be03cea5e44a27edc0.pdf | doi = 10.1037/0022-3514.72.3.592}}
 *{{cite journal | last1=Kubitschek | first1=Warren N. | last2=Hallinan | first2=Maureen T. | title=Tracking and Students' Friendships | journal=Social Psychology Quarterly | date=1998 | jstor=2787054 | doi=10.2307/2787054 | issn=0190-2725 | volume=61 | issue=1 | pages=1–15}}
@@ -118,12 +118,11 @@ There are several reasons that a relationship, whether friendly or romantic, may
 *{{cite journal | last1=Montoya | first1=R. Matthew | last2=Horton | first2=Robert S. | title=On the Importance of Cognitive Evaluation as a Determinant of Interpersonal Attraction. | journal=Journal of Personality and Social Psychology | date=2004 | url=http://persweb.wabash.edu/facstaff/hortonr/pubs/Montoya%20%26%20Horton%20(2004).pdf | doi=10.1037/0022-3514.86.5.696 | issn=1939-1315 | volume=86 | issue=5 | pages=696–712}}
 *{{cite journal | last1 = Moskowitz | last2 = Ho | first2 = Moon-ho Ringo | last3 = Turcotte-tremblay | first3 = Anne-marie | year = 2007 | title = Contextual Influences on Interpersonal Complementarity | journal = Personality and Social Psychology Bulletin | volume = 33 | issue = 8| pages = 1051–1063 | doi=10.1177/0146167207303024 | pmid = 17586734 | url=https://www.academia.edu/download/33165501/Pers_Soc_Psychol_Bull-2007-Moskowitz-1051-63.pdf}}
 
-==External links==
+==外部链接==
 *{{Commonscat-inline}}
 
 {{Emotion-footer}}
 
-[[Category:Interpersonal attraction| ]]
 [[Category:人際關係]]
 [[Category:愛]]
 [[Category:約會]]
